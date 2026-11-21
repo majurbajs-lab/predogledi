@@ -38,6 +38,18 @@
   .kat-noga { background: var(--besedilo); color: #ece8e2; padding: 28px 0; font-size: .9375rem; }
   .kat-noga a { color: #fff; }
   .kat p, .kat li { text-align: left; }
+  .sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .jez-izbira { padding: 14px 0 0; }
+  .jez-izbira ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+  .jez-izbira a { display: inline-block; min-width: 48px; min-height: 44px; padding: 10px 14px; box-sizing: border-box; text-align: center; font-weight: 700; color: var(--besedilo); text-decoration: none; border: 1px solid var(--crta-polje); }
+  .jez-izbira a:hover { background: var(--ozadje-2); }
+  .jez-izbira a[aria-current="true"] { background: var(--besedilo); color: #fff; border-color: var(--besedilo); }
+  .kat h4 { font-size: 1rem; margin: 1.3em 0 .3em; }
+  .kat section.jezik { border-top: 0; padding-top: 0; margin-top: 0; }
+  .kat section.jezik > section { margin-top: 28px; padding-top: 28px; }
+  .kat section.jezik + section.jezik { border-top: 1px solid var(--crta); margin-top: 56px; padding-top: 8px; }
+  .kat .jezik[hidden] { display: none; }
+  .kat-vsebina { margin-top: 20px; }
 </style>
 </head>
 <body>
@@ -57,222 +69,519 @@
 
 <main class="kat" id="vsebina">
 
-  <h1>Dobrodošli!</h1>
+<nav class="jez-izbira" aria-label="Jezik / Language / Sprache / Lingua">
+  <ul>
+    <li><a href="#sl" lang="sl" hreflang="sl" aria-label="Slovenščina" data-jezik="sl">SL</a></li>
+    <li><a href="#en" lang="en" hreflang="en" aria-label="English" data-jezik="en">EN</a></li>
+    <li><a href="#de" lang="de" hreflang="de" aria-label="Deutsch" data-jezik="de">DE</a></li>
+    <li><a href="#it" lang="it" hreflang="it" aria-label="Italiano" data-jezik="it">IT</a></li>
+  </ul>
+</nav>
 
+<section id="sl" lang="sl" class="jezik" aria-labelledby="sl-h1">
+  <h1 id="sl-h1">Dobrodošli v B&amp;W Križ</h1>
+  <p>Tukaj so zbrane informacije za prijetno bivanje in raziskovanje okolice.</p>
   <nav aria-label="Vsebina vodnika">
     <ul class="kat-vsebina">
-      <li><a href="#dobrodosli">Dobrodošli in hišni red</a></li>
-      <li><a href="#vipavski-kriz">Vipavski Križ</a></li>
-      <li><a href="#hrana">Hrana</a></li>
-      <li><a href="#izleti">Nekaj idej za izlete</a></li>
-      <li><a href="#vino">Vino</a></li>
-      <li><a href="#sport">Športne aktivnosti</a></li>
+      <li><a href="#sl-3">Vaše bivanje</a></li>
+      <li><a href="#sl-25">Pri nas</a></li>
+      <li><a href="#sl-37">Hrana in vino</a></li>
+      <li><a href="#sl-61">Raziskujte okolico</a></li>
+      <li><a href="#sl-83">Šport in aktivnosti v naravi</a></li>
     </ul>
   </nav>
-
-  <section id="dobrodosli" aria-labelledby="n-dobrodosli">
-    <h2 id="n-dobrodosli">Dobrodošli in hišni red</h2>
-    <p>Dobrodošli v nastanitvah podjetja B &amp; W Križ. Tjaša Jug ga upravljam ob pomoči sinov Borje in Tiborja Slamiča.</p>
-    <p>Podjetje bilo ustanovljeno leta 2018 z namenom povečevanja turistične ponudbe v Vipavskem Križu, enem od biserov Vipavske doline. Samo ime že nakazuje povezavo z vinarstvom, saj je ime nastalo po analogiji B &amp; B (bed and breakfast = postelja in zajtrk), vendar poleg prenočišča gostom nudimo predvsem spoznavanje z vinom (bed &amp; wine = postelja in vino) - v lično urejenem večnamenskem prostoru, na eni najlepših teras v Vipavski dolini ali pa pri okoliških vinarjih.</p>
-    <p>Rezervacija nastanitve poteka preko elektronske pošte <a href="mailto:tjasa@slamic-kriz.si">tjasa@slamic-kriz.si</a>. Ob povpraševanju gost dobi hišni red, ki ga z rezervacijo sprejme.</p>
-    <p>Do nastanitve je dostop mogoč z osebnim vozilom. Ker je gornje parkirišče namenjeno domačinom, Vas prosimo, da čez noč vozilo parkirate na spodnjem parkirišču. Parkirišče je ponoči osvetljeno.</p>
-    <p>Prijava gostov poteka med 17. in 21. uro, oziroma po dogovoru. Ob prihodu v nočnih urah lahko zahtevamo predplačilo. Prosimo, da ob prihodu predstavniku sobodajalca predložite osebni dokument vseh, ki bodo v nastanitvi bivali.</p>
-    <p>V vseh prostorih nastanitve je kajenje prepovedano, dovoljeno je zgolj na terasi. Z globo 125 eurov se kaznuje posameznik, (UL RS 29/2017), če kadi oziroma uporablja tobak, tobačne izdelke in povezane izdelke v javnih in delovnih prostorih, kjer je to prepovedano.</p>
-    <p>Sobe imajo talno hlajenje (gumb v levo) oziroma gretje (gumb v desno). Prosimo, da oken v vaši odsotnosti ne puščate na stežaj odprtih, saj so lahko pri nas vetrovi zelo sunkoviti. Burja je veter, ki je lahko zelo moteč.</p>
-    <p>Voda v nastanitvi je pitna.</p>
-    <p><strong>Wifi geslo je [geslo vstavim ob objavi] na vseh omrežjih (slamic-bw).</strong></p>
-    <p>Sobe nimajo televizije, je pa televizija na razpolago v recepciji.</p>
-    <p>Gostom je na razpolago večnamenski prostor s hladilnikom in manjšo kuhinjo (kuhalna plošča, mikrovalovna pečica, grelnik za vodo).</p>
-    <p>V hladilniku vam ponujamo hišno vino: rdeče zgoraj in belo spodaj. Buteljke so plačljive. V kuhinji je tudi zamrzovalnik s sladoledom – sladoled je za goste brezplačen, veseli pa bomo prostovoljnega prispevka.</p>
-    <p>Zajtrk je v večnamenskem prostoru oziroma na terasi, od 8h do 10h oziroma po dogovoru. Na razpolago je narezek, nekaj sladkega, maslo in marmelada, kosmiči, jogurti... Če imate posebne želje, povejte, poskusili vam bomo ugoditi. Zelo pomembno nam je zadovoljstvo gostov, vendar nam je pomembno tudi zmanjševanje ostankov hrane, čemur so prilagojene porcije, vendar vam z veseljem pripravimo »dodatek«. Če imate alergijo oziroma prehransko motnjo, nas o tem prosim obvestite ob rezervaciji/ najkasneje ob prihodu.</p>
-    <p>Večerje ne nudimo, v nadaljevanju nekaj predlogov.</p>
-    <p>V prostorih pričakujemo mir od 22h do 7h zjutraj. V tem času so vhodna vrata na prednji (terasa) in zadnji strani zaklenjena. Ob ključu sobe imate še ključ prednjih vrat.</p>
-    <p>Odjava je mogoča do 10h oziroma po dogovoru, plačilo je možno z gotovino ali kartico. Ob odhodu prosimo, da ključe pustite v vratih.</p>
-    <p>Vrednostne predmete in denar lahko deponirate v sefu v recepciji.</p>
-    <p>Imamo radovedne muce (št. odvisno od trenutne situacije 😊, praviloma 3). Če imate alergijo ali zgolj niste ljubitelj mačk, nas prosim o tem obvestite, da vam olajšamo bivanje. Domače živali gostov so dovoljene ob vnaprejšnjem dogovoru.</p>
-    <p>Dodatne brisače in dodatni toaletni papir so na voljo na omari na hodniku. Sobe so čiščene dvakrat tedensko, saj vam želimo zagotoviti zasebnost. Posteljnina je menjana tedensko, jo pa na željo gostov zamenjamo. Šivalni pribor in pribor za čiščenje čevljev sta na razpolago na željo gostov.</p>
-    <p>Pridržujemo si pravico, da v času odsotnosti gostov, vendar ob vaši vednosti, vstopimo v sobo, da bi preprečili škodo ali nevarnost oziroma opravili nujna servisna dela.</p>
-    <p>Cenimo sproščenost in želimo, da se počutite domače. Vendar vam bomo v primeru namernega uničevanja inventarja škodo zaračunali. Če pride do okvare / večjih težav, nas prosim obvestite.</p>
-    <p><strong>Želimo vam prijetno bivanje!</strong></p>
-    <p class="podpis">B &amp; W Križ d.o.o.<br>Tjaša Jug<br>Ajdovščina, 1. 6. 2022</p>
+  <section id="sl-3" aria-labelledby="sl-3-t">
+    <h2 id="sl-3-t">Vaše bivanje</h2>
+    <p>Prihod je mogoč med 17.00 in 21.00 oziroma po predhodnem dogovoru. Ob prihodu vas prosimo za osebne dokumente vseh gostov, ki bodo bivali pri nas, saj jih potrebujemo za prijavo gostov.</p>
+    <p>Z avtomobilom lahko pripeljete do hiše in odložite prtljago. Nato vas prosimo, da vozilo parkirate na spodnjem parkirišču. Zgornje parkirišče je namenjeno domačinom.</p>
+    <p>Spodnje parkirišče je ponoči osvetljeno.</p>
+    <p>Sobo je treba zapustiti do 10.00 oziroma po dogovoru. Plačilo je mogoče z gotovino ali plačilno kartico. Ob odhodu prosimo, da ključe pustite v vratih sobe.</p>
+    <h3 id="sl-8">Hišni red</h3>
+    <p>Prosimo, da med 22.00 in 7.00 upoštevate nočni mir in ne motite drugih gostov. V tem času so vhodna vrata zaklenjena. Poleg ključa sobe imate tudi ključ vhodnih vrat.</p>
+    <p>Kajenje je prepovedano v vseh notranjih prostorih nastanitve, vključno s sobami, kopalnicami in skupnimi prostori. Dovoljeno je izključno na terasi. Kršitev prepovedi kajenja lahko povzroči dodatne stroške čiščenja in odpravljanja posledic kajenja, ki jih zaračunamo gostu.</p>
+    <p>Hišni ljubljenčki so dovoljeni po predhodnem dogovoru.</p>
+    <p>Pri nas živijo tudi mačke. Če imate alergijo ali vam bližina mačk ne ustreza, nam to prosimo sporočite, da vam lahko olajšamo bivanje.</p>
+    <p>Prosimo, da z opremo ravnate skrbno. Če opazite okvaro ali povzročite poškodbo, nas o tem obvestite. Za namerno povzročeno škodo lahko zaračunamo stroške popravila oziroma nadomestitve poškodovane opreme.</p>
+    <h3 id="sl-14">Sobe in praktične informacije</h3>
+    <p>Sobe imajo talno ogrevanje in hlajenje. Temperaturo uravnavate z regulatorjem v sobi (v levo za hlajenje, v desno za ogrevanje).</p>
+    <p>Izberite omrežje Wi-Fi z imenom, ki se začne s slamic ali ASUS. Geslo je za vsa omrežja enako: [geslo vstavim ob objavi].</p>
+    <p>Čiščenje sob in menjavo posteljnine izvajamo na željo gostov. Če želite čiščenje sobe ali menjavo posteljnine, nam to sporočite.</p>
+    <p>Dodatne brisače in toaletni papir so vam na voljo na omari na hodniku.</p>
+    <p>Na željo sta na voljo tudi šivalni pribor in pribor za čiščenje čevljev.</p>
+    <p>V sobah so hladilniki, televizija pa je na voljo v skupnem prostoru.</p>
+    <p>Voda iz pipe je pitna.</p>
+    <p>Nahajamo se v mirnem in varnem okolju. Če želite svoje vrednostne predmete dodatno zavarovati, vam je v recepciji na voljo sef.</p>
+    <p>Trajnost nam je pomembna, zato bomo veseli, če boste ob odhodu iz sobe ugašali luči in zapirali okna. Prosimo tudi, da med ogrevanjem ali hlajenjem prostora ne puščate odprtih oken.</p>
+    <p>V Vipavski dolini lahko močno piha burja, zato je zapiranje oken pomembno tudi zaradi varnosti.</p>
   </section>
-
-  <section id="vipavski-kriz" aria-labelledby="n-kriz">
-    <h2 id="n-kriz">Vipavski Križ</h2>
-    <p>Vipavski Križ sodi med najlepše zgodovinske kulturne spomenike v Sloveniji. Leži na podolgovatem hribu v osrednjem delu ajdovskega dela Vipavske doline.</p>
-    <p>Hrib, na katerem leži vas, je bil naseljen že v predrimskih časih. V času rimskega cesarstva je v bližini tekla pomemba cesta med Oglejem (rimska Aquileia) čez Hrušico (rimsko Ad Pirum), do Ljubljane (rimsko Emona). Prvi pisne listine o kraju pa segajo v 13. stoletje - vojvoda Bernard Koroški je 29.11.1252 naselje Villa Crucis podaril opatiji v Rožacu blizu Čedada. Konec 15. stoletja, po uspešnem turškem zavzetju Gorice, je takratni goriški škof dal zgraditi štiristolpni grad in leta 1483 so ga Goriški grofje obdali z obzidjem zaradi nevarnosti turških vpadov. Leta 1507 je Vipavski Križ dobil tržne pravice, leta 1532 pa ga je cesar Ferdinand povzdignil v mesto. Leta 1636 so zgradili kapucinski samostan, v katerem je živel tudi pridigar Janez Svetokriški.</p>
-
-    <h3>Kapucinski samostan v Vipavskem Križu</h3>
-    <p>Sredi Vipavske doline se dviga na griču starodavno naselje Vipavski Križ. Leta 1482 so ga goriški grofje obdali z močnim obzidjem proti Turkom in Benečanom; leta 1507 dobi pravice trga; leta 1532 ga povzdigne cesar Ferdinand I. &gt;za večne čase&lt; v mesto, menda najmanjše v cesarstvu. Leta 1535 pozidajo tu grofje Thurn mogočen grad. Ker pa simpatizirajo s protestanti, morajo grad prodati katoliškim Attemsom (1605). Ti zgradijo leta 1637 ob svojem gradu za kapucine samostan in cerkev sv. Frančiška, v kateri je grobnica grofov Attem-sov. Leta 1660 so kriški meščani s pomočjo istih grofov ob nekdanji cerkvici sv. Križa postavili mogočno današnjo župnijsko cerkev</p>
-    <p>Po 300 letih začne v prejšnjem stoletju mestece izgubljati svojo veljavo, ko se vedno bolj začne uveljavljati Ajdovščina. Ko leta 1846 burja razkrije streho gradu, se grofje Attems odselijo in grad začne propadati. Od leta 1885 je v severnem krilu gradu osnovna šola. Poslopje štirirazredne šole so v letih 1995/96 na novo preuredili.</p>
-
-    <h3>Samostanska knjižnica</h3>
-    <p>Najdragocenejše delo, ki ga hrani samostan, je rokopisni kodeks - molitvenik iz 15. stoletja, pisan v gotski minuskuli in okrašen z bogatimi iluminacijami in inicialkami. Od dragocenosti hrani knjižnica 5 knjig pridig Sveti priročnik rojaka kapucina Janeza Svetokriškega, zbrane spise sv. Hieronima v 24 zvezkih, dela sv. Avguština v 18. zvezkih (Benetke 1740-1770), Schönlebnovo Carniolia antiqua et nova (1681), Rogerijev pridigarski priročnik Palmarium Empyri-um (1742), itd.</p>
-    <p>Pri ogledu starega dela knjižnice lahko vidimo okoli 2000 knjig, tiskanih med leti 1510 in 1800. Celotna samostanska knjižnica pa šteje blizu 25.000 knjig. Precejšnjo škodo je utrpela po letu 1917, ko so jo bili bratje zaradi bližine soške fronte prisiljeni preseliti v Krško. Predvsem med drugo svetovno vojno in po njej so bile knjige v Krškem prepuščene na milost in nemilost komurkoli. V odsotnosti bratov kapucinov so z njimi celo kurili. Tako se je ohranila le desetina prvotnega knjižnega fonda.</p>
-
-    <h3>Pot okrog Vipavskega Križa</h3>
-    <p>Okrog Vipavskega Križa je speljana sprehajalna pot, dolga 8 km, označena s smerokazi. V poletnem času vam je ne priporočamo, saj je precej izpostavljena soncu, takrat se raje zapeljite do reke Vipave in se sprehodite v njenem hladu.</p>
-    <p>Vzhodno od gradu se nahajata tudi igrišči.</p>
-
-    <h3>Lokalna trgovinica in degustarnica</h3>
-    <p>Darovi Vipavske<br>
-      T: <a href="tel:+38631393753">0038631393753</a><br>
-      <a href="mailto:info@darovivipavske.si">info@darovivipavske.si</a><br>
-      <a href="https://www.darovivipavske.si/">https://www.darovivipavske.si/</a></p>
+  <section id="sl-25" aria-labelledby="sl-25-t">
+    <h2 id="sl-25-t">Pri nas</h2>
+    <p>Gostom je na voljo skupni prostor z neposrednim izhodom na teraso. V njem se lahko družite, preberete knjigo ali preprosto uživate v mirnem trenutku.</p>
+    <p>Uporabljate lahko manjšo kuhinjo s kuhalno ploščo, mikrovalovno pečico in grelnikom vode.</p>
+    <p>V poletni sezoni je na terasi na voljo žar, ki ga lahko uporabljate po predhodnem dogovoru. Prosimo, da prinesete svoje oglje.</p>
+    <p>Ime B&amp;W pomeni Bed &amp; Wine in odraža našo povezanost z vinsko kulturo Vipavske doline. Gostom je v hladilniku v skupnem prostoru brezplačno na voljo hišno vino (bag-in-box). Na voljo so tudi ustekleničena vina, ki so plačljiva.</p>
+    <p>Če želite pobliže spoznati vipavska vina in njihove pridelovalce, vam z veseljem priporočimo lokalne vinarje.</p>
+    <p>Prosimo, da po uporabi kuhinje in skupnih prostorov pospravite za seboj ter jih pustite urejene tudi za druge goste.</p>
+    <h3 id="sl-32">Zajtrk</h3>
+    <p>Zajtrk postrežemo med 8.00 in 10.00 oziroma po predhodnem dogovoru, v skupnem prostoru ali na terasi, kadar vreme to dopušča.</p>
+    <p>Pri pripravi zajtrka dajemo prednost lokalnim sestavinam. Ponudba vključuje slane in sladke jedi, kruh, maslo, marmelado, kosmiče, jogurt... Kadar je gostov več, pripravimo samopostrežni bife, sicer zajtrk postrežemo individualno.</p>
+    <p>Ker želimo zmanjševati količino zavržene hrane, porcije prilagajamo številu gostov in njihovim željam. Če želite še kaj, vam z veseljem postrežemo.</p>
+    <p>Če imate alergije, prehranske omejitve ali posebne želje, nam to prosimo sporočite ob rezervaciji oziroma najpozneje ob prihodu.</p>
   </section>
-
-  <section id="hrana" aria-labelledby="n-hrana">
-    <h2 id="n-hrana">Hrana</h2>
-    <p>Nekaj za pod zob vam zagotovo lahko ponudi vsak vinar, z narezkom se lahko okrepčate v Darovih Vipavske, če pa želite celoten obrok, predlagamo, da se zapeljete nekaj km stran do gostilne (urniki september 2020):</p>
+  <section id="sl-37" aria-labelledby="sl-37-t">
+    <h2 id="sl-37-t">Hrana in vino</h2>
+    <p>Vipavski Križ in okoliške vasi imajo dolgo vinogradniško tradicijo. Priporočamo, da obiščete katerega od lokalnih vinarjev, do katerih se lahko odpravite kar peš.</p>
+    <h3 id="sl-39">Vipavski Križ – ponudba hrane in vina</h3>
+    <p>V kraju lahko obiščete tudi naslednja ponudnika:</p>
     <ul class="seznam">
-      <li>Gostilna pri izviru Hublja: 05 366 37 88, 041 201 924, odprto: PO, ČE - NE 12 - 22</li>
-      <li>Gostilna Sivi Čaven: 05 368 81 08, odprto PO, TO 9 – 14, SR, ČE, P 9 – 16, SO, NE 9 – 22</li>
-      <li>Picerija grad Ozeljan: 05 3088255, odprto SR – PE 16 – 22, SO 15 – 24, NE 12 – 22</li>
+      <li><a href="https://www.vipavskikriz.si/sl" target="_blank" rel="noopener">Zavod Vipavski Križ<span class="sr"> (odpre se v novem zavihku)</span></a></li>
+      <li><a href="https://share.google/wHEJfsNcmQvJs1P9D" target="_blank" rel="noopener">Hiša okusov<span class="sr"> (odpre se v novem zavihku)</span></a></li>
     </ul>
-  </section>
-
-  <section id="izleti" aria-labelledby="n-izleti">
-    <h2 id="n-izleti">Nekaj idej za izlete</h2>
-    <h3>po Vipavski dolini:</h3>
+    <h4>Vipavski Križ</h4>
     <ul class="seznam">
-      <li>izlet po Gori: sprehod do Otliškega okna, ledena jama, škraplje, škavnice, naravni rezervati na Gori (Golaki, Smrekova draga, Paradana, Smrečje)</li>
-      <li>reke in izviri: Vipava, Hubelj, Bela</li>
-      <li>nostalgija prve svetovne vojne: spomenik na Cerju, kostnica in muzej v Kobaridu, jarki na Sabotinu</li>
-      <li>Nova Gorica: grobnica Burbonov, trg Evrope, Solkanski most, Sveta gora</li>
-      <li>gradovi in dvorci: Goče, Vipava, Zemono, Rihenberk, Kromberk, Vipavski Križ, ...</li>
-      <li>muzeji in galerije: Pilonova glerija, Grad Kromberk, Muzejska zbirka Ajdovščina, Lokarjeva galerija, Galerija Lična hiša, Muzej na meji, Vinarski muzej...</li>
-      <li>tehnološka dediščina: Fužine ob Hublju, Jochmannov mlin v Ajdovščini</li>
-      <li>arheološka dediščina: Castra, Ad Pirum (Hrušica), bitka pri Mrzli reki, akvedukt nad Vrtovinom, tabor nad Črničami</li>
+      <li>Vina Kovač, Vipavski Križ 25 – 051 422 481</li>
+      <li>Januš Valič, Vipavski Križ 14/a – 051 385 116</li>
+      <li>Vinarstvo Jazbar, Vipavski Križ 55 – 031 613 892</li>
+      <li>Vinarstvo Černigoj, Vipavski Križ 1/h – 041 728 525</li>
     </ul>
-    <h3>Dobro izhodišče za izlet:</h3>
+    <h4>Bližnja okolica</h4>
     <ul class="seznam">
-      <li>lepote Soške doline: Soča, Kanin</li>
-      <li>spoznajte Kras: Štanjel, Lipica, Škocjanske jame (UNESCO)</li>
-      <li>skrivnosti Idrije (UNESCO): staro mestno jedro, rudnik živega srebra, čipke, žlikrofi</li>
-      <li>nostalgija prve svetovne vojne: spomenik na Cerju, kostnica in muzej v Kobaridu, jarki na Sabotinu</li>
+      <li>Branko Brataševec, Male Žablje 10/a – 041 504 504</li>
+      <li>Vina Valič, Cesta 34 – 031 850 283</li>
+      <li>Peter Bakaršič, Male Žablje 62/a – 031 868 121</li>
+      <li>Vinarstvo Valter Brataševec, Male Žablje 33/a – 041 551 806</li>
+    </ul>
+    <p>Za degustacije priporočamo predhodni dogovor.</p>
+    <p>Če želite obiskati tudi druge vinarje v Vipavski dolini, nas vprašajte za priporočilo.</p>
+    <p>Nekaj za pod zob vam lahko ponudijo tudi vinarji, z narezkom pa se lahko okrepčate v Darovih Vipavske. Če si želite celoten obrok, predlagamo, da se zapeljete nekaj kilometrov stran:</p>
+    <ul class="seznam">
+      <li><a href="https://share.google/tdKhXSo05UhGqZsyZ" target="_blank" rel="noopener">Gostilna pri izviru Hublja<span class="sr"> (odpre se v novem zavihku)</span></a></li>
+      <li><a href="https://share.google/ymfZ8O9V81XeVXMCn" target="_blank" rel="noopener">Gostilna Sivi Čaven<span class="sr"> (odpre se v novem zavihku)</span></a></li>
+      <li><a href="https://share.google/WSHasc03GXmfHLeI0" target="_blank" rel="noopener">Picerija Grad Ozeljan<span class="sr"> (odpre se v novem zavihku)</span></a></li>
+      <li><a href="https://share.google/jj14ofEc0njTpa84a" target="_blank" rel="noopener">Kriket<span class="sr"> (odpre se v novem zavihku)</span></a></li>
+    </ul>
+    <p>Odpiralne čase in lokacije lahko preverite na Google Maps.</p>
+  </section>
+  <section id="sl-61" aria-labelledby="sl-61-t">
+    <h2 id="sl-61-t">Raziskujte okolico</h2>
+    <p>Vipavski Križ je majhno zgodovinsko naselje, ki ga je najlepše odkrivati peš. Sprehodite se po ozkih ulicah, obiščite samostansko cerkev in uživajte v razgledih na Vipavsko dolino.</p>
+    <p>Vzhodno od gradu sta otroško in športno igrišče.</p>
+    <p>Okrog Vipavskega Križa je speljana približno 8 km dolga sprehajalna pot, označena s smerokazi. Poleti je zaradi izpostavljenosti soncu ne priporočamo. Takrat se raje zapeljite do reke Vipave in se sprehodite ob njej, kjer je prijetneje in hladneje.</p>
+    <h3 id="sl-65">Nekaj idej za izlete</h3>
+    <p>Po Vipavski dolini in bližnji okolici:</p>
+    <ul class="seznam">
+      <li>Izlet po Gori: Otliško okno, ledena jama, škraplje in škavnice, naravni rezervati na Gori (Golaki, Smrekova draga, Paradana, Smrečje).</li>
+      <li>Reke in izviri: Vipava, Hubelj, Bela.</li>
+      <li>Dediščina prve svetovne vojne: spomenik na Cerju, jarki na Sabotinu.</li>
+      <li>Nova Gorica in okolica: grobnica Burbonov, Trg Evrope, Solkanski most, Sveta gora.</li>
+      <li>Gradovi in dvorci: Goče, Vipava, Zemono, Rihemberk, Kromberk, Vipavski Križ.</li>
+      <li>Muzeji in galerije: Pilonova galerija, Grad Kromberk, Muzejska zbirka Ajdovščina, Lokarjeva galerija, Galerija Lična hiša, Muzej na meji, Vinarski muzej.</li>
+      <li>Tehnološka dediščina: fužine ob Hublju, Jochmannov mlin v Ajdovščini.</li>
+      <li>Arheološka dediščina: Castra, Ad Pirum (Hrušica), bitka pri Mrzli reki, akvedukt nad Vrtovinom, tabor nad Črničami.</li>
+    </ul>
+    <h4>Za celodnevni izlet</h4>
+    <ul class="seznam">
+      <li>Soška dolina: reka Soča, Kanin, Kobarid s kostnico in muzejem prve svetovne vojne.</li>
+      <li>Kras: Štanjel, Lipica, Škocjanske jame (UNESCO).</li>
+      <li>Idrija (UNESCO): staro mestno jedro, rudnik živega srebra, čipke in žlikrofi.</li>
       <li>Slovenska Istra</li>
-      <li>Furlanija: Trst, Gradež, Oglej, Gorica</li>
+      <li>Furlanija in bližnja Italija: Trst, Gradež, Oglej, Gorica.</li>
       <li>Benetke</li>
       <li>Ljubljana</li>
     </ul>
   </section>
-
-  <section id="vino" aria-labelledby="n-vino">
-    <h2 id="n-vino">Vino</h2>
-    <p>Vino je pijača, ki nas spremlja na pomembnih življenjskih prelomnicah, zato se nam zdi pomembno razvijanje vinske kulture. Pri čemer je seveda ključno znanje. Praviloma spoštujemo stvari, ki jih poznamo in razumemo. Podobno je tudi z vinom. Zato želimo, da naši gostje vino spoznavajo, le tako bodo do njega razvili ustrezen odnos in bo njegova vloga povezovalna, ne pa razdiralna.</p>
-    <p>Seveda pa se lahko ob vinu sprostite in razvežete jezik: lahko s hišnim vinom, ki je za naše goste brezplačno ali obiskom ene izmed lokalnih kleti (do 5 minut peš):</p>
-    <ul class="seznam">
-      <li>Januš Valič (<a href="tel:+38651385116">051 385 116</a>)</li>
-      <li>Vina Kovač (<a href="tel:+38641491352">041 491 352</a>)</li>
-      <li>Branko Brataševec (<a href="tel:+38641504504">041 504 504</a>)</li>
-    </ul>
-    <p>Pospremimo/ odpeljemo pa vas tudi do poznanih vinarjev v bližnji okolici (v nadaljevanju). Stroške degustacij poravnate direktno pri vinarjih, cena do 25 € na osebo.</p>
-
-    <div class="vinar">
-      <h3>Tilia Estate</h3>
-      <p>Potoče 41, 5263 Dobravlje, Slovenija<br>
-        T: <a href="tel:+38653646684">+386 (0)5 364 66 84</a> M: <a href="tel:+38631399748">+386 (0)31 399 748</a><br>
-        <a href="mailto:info@tiliaestate.si">info@tiliaestate.si</a><br>
-        <a href="http://tiliaestate.si/">http://tiliaestate.si/</a></p>
-      <p class="opomba" lang="en">40 minutes walk, 10 minutes by car</p>
-      <p>Med vinarjem in porabnikom, ki kupuje naše vino, je neka povezava, pot, katere večji del naj bi tekel v vinogradu. Ta je pod milim nebom in na njej se - predvsem zaradi nepredvidljivega vremena - le redko dogaja to, kar si želimo. Dober vinogradnik vinar si prizadeva, da ob trgatvi pripelje v klet tako grozdje, da ga s čim manj enološkimi nadgradnjami predela v vino s kupcu prepoznavno identiteto. <a href="https://www.ovinu.si/584">https://www.ovinu.si/584</a></p>
-    </div>
-
-    <div class="vinar">
-      <h3>Vina Sveti Martin</h3>
-      <p>Sveti Martin, Brje 121, 5263 Dobravlje, Slovenija<br>
-        T: <a href="tel:+38653057700">00386 05 3057 700</a><br>
-        <a href="mailto:peter@vinasvetimartin.si">peter@vinasvetimartin.si</a><br>
-        <a href="http://www.vinasvetimartin.si/">http://www.vinasvetimartin.si/</a></p>
-      <p class="opomba" lang="en">1,5 hour walk, 15 minutes by car</p>
-      <p>„Naša vina so delana na okusu in ne vonju, saj sem mnenja, da se mora impresija spoznavanja vina stopnjevati. To je tudi eden od razlogov, da v naših vinogradih nimamo zasajenih aromatičnih sort, kot je na primer sauvignon. Vonj naj bo korekten, a ne preveč intenziven, okus naj nadgradi vonj in ne obratno.“ <a href="http://naturscek.si/poskusam-se-drzati-tradicije/">http://naturscek.si/poskusam-se-drzati-tradicije/</a></p>
-    </div>
-
-    <div class="vinar">
-      <h3>Posestvo Ferjančič</h3>
-      <p>Anica &amp; Peter Ferjančič<br>
-        Planina 73, SI-5270, Ajdovščina, Slovenija, EU<br>
-        T: <a href="tel:+38653689055">(05) 368 90 55</a>, <a href="tel:+38641834013">041 834 013</a>, F: (05) 368 90 54<br>
-        <a href="mailto:vina@ferjancic.si">vina@ferjancic.si</a><br>
-        <a href="http://www.ferjancic.si/">http://www.ferjancic.si/</a></p>
-      <p class="opomba" lang="en">1,5 hour walk, 15 minutes by car</p>
-      <p>»Mošt spontano fermentira, potem ga pretočimo v rabljene sodčke, kjer vino počiva na drožeh, naredi se tudi biološki razkis. Po letu dni vino iz sodčkov pretočimo v inoks, čez zimo se vino stabilizira, na pomlad pa gre v steklenice. Na trg gre torej po dveh letih v sod.« <a href="https://www.ovinu.si/720">https://www.ovinu.si/720</a></p>
-    </div>
-
-    <div class="vinar">
-      <h3>Guerila</h3>
-      <p>Planina 111, 5270 Ajdovščina<br>
-        T: <a href="tel:+38641616091">00386 41 616 091</a><br>
-        <a href="mailto:guerila@petric.si">guerila@petric.si</a><br>
-        <a href="http://www.guerila.si/">http://www.guerila.si/</a></p>
-      <p class="opomba" lang="en">1,5 hour walk, 15 minutes by car</p>
-      <p>»Naš cilj so čista, a hkrati karakterna vina, ki imajo kaj povedati in so plod predvsem dobrega in trdega dela v vinogradih. Skrajno neumno je vse to 'zabiti' z vplivom lesa, kar se rado zgodi pri uporabi barikov, zato jih postopoma umikamo iz naše kleti,« <a href="https://www.ovinu.si/664">https://www.ovinu.si/664</a></p>
-    </div>
-
-    <div class="vinar">
-      <h3>Posestvo Štokelj</h3>
-      <p>Planina 9, SI-5270 Ajdovščina, Slovenija<br>
-        T: <a href="tel:+38653680203">+ 386 (0)5 368 02 03</a>, M: <a href="tel:+38641483777">+ 386 (0)41 483 777</a><br>
-        <a href="mailto:posestvo@stokelj.si">posestvo@stokelj.si</a><br>
-        <a href="http://www.stokelj.si/">http://www.stokelj.si/</a></p>
-      <p class="opomba" lang="en">1,5 hour walk, 15 minutes by car</p>
-      <p>“Štokelj je klasik. Pozornosti ne zbuja niti s (pre)dolgimi maceracijami, niti z bujnimi alkoholi, niti s pretirano odsotnostjo žvepla. ” <a href="https://www.ovinu.si/518">https://www.ovinu.si/518</a></p>
-    </div>
+  <section id="sl-83" aria-labelledby="sl-83-t">
+    <h2 id="sl-83-t">Šport in aktivnosti v naravi</h2>
+    <p>Vipavska dolina ponuja številne možnosti za pohodništvo, kolesarjenje, plezanje, jadralno padalstvo in druge aktivnosti v naravi.</p>
+    <p>Podrobne informacije, predloge poti in ponudnike aktivnosti najdete na turističnem portalu <a href="https://www.vipavskadolina.si/aktivno" target="_blank" rel="noopener">Vipavska dolina – Aktivno<span class="sr"> (odpre se v novem zavihku)</span></a></p>
+    <p>Za dodatne informacije in priporočila se lahko obrnete tudi na nas.</p>
   </section>
+</section>
 
-  <section id="sport" aria-labelledby="n-sport">
-    <h2 id="n-sport">Športne aktivnosti</h2>
-
-    <h3>Športno plezanje / <span lang="en">Free climbing</span> / <span lang="de">Klettern</span> / <span lang="it">Arrampicata</span></h3>
-    <div class="tabela"><table>
-      <caption>Vipavska bela (število smeri po težavnosti)</caption>
-      <thead><tr><th scope="col">4a ... 4c+</th><th scope="col">5a ... 5c+</th><th scope="col">6a ... 6b+</th><th scope="col">6c ... 7a+</th><th scope="col">7b ... 7c+</th><th scope="col">8a ... 9b</th></tr></thead>
-      <tbody><tr><td>11</td><td>25</td><td>31</td><td>20</td><td>17</td><td>21</td></tr></tbody>
-    </table></div>
-    <div class="tabela"><table>
-      <caption>Vipava (število smeri po težavnosti)</caption>
-      <thead><tr><th scope="col">4a ... 4c+</th><th scope="col">5a ... 5c+</th><th scope="col">6a ... 6b+</th><th scope="col">6c ... 7a+</th><th scope="col">7b ... 7c+</th></tr></thead>
-      <tbody><tr><td>61</td><td>76</td><td>69</td><td>45</td><td>12</td></tr></tbody>
-    </table></div>
-
-    <h3>Jadralno padalstvo / <span lang="en">Paragliding</span> / <span lang="de">Gleitschirmfliegen</span> / <span lang="it">Parapendio</span></h3>
-    <ul class="seznam">
-      <li>Obisk vzletišča / <span lang="en">Takeoff visit</span> / <span lang="de">Startbesuch</span> / <span lang="it">Visita al decollo</span>: Lijak, Kovk</li>
-      <li>Tandemski let / <span lang="en">Tandem flight</span> / <span lang="de">Tandemflug</span> / <span lang="it">Volo in tandem</span> (Damjan Pregelj, <a href="tel:+38631327953">031 327 953</a>, <a href="mailto:pregelj.d@siol.net">pregelj.d@siol.net</a>)</li>
-      <li>Spoznavanje s padalom / <span lang="en">First steps with paraglider</span> / <span lang="de">Gleitschirm kennenlernen</span> / <span lang="it">Conoscere parapendio</span> (Damjan Pregelj, <a href="tel:+38631327953">031 327 953</a>, <a href="mailto:pregelj.d@siol.net">pregelj.d@siol.net</a>)</li>
+<section id="en" lang="en" class="jezik" aria-labelledby="en-h1">
+  <h1 id="en-h1">Welcome to B&amp;W Križ</h1>
+  <p>Here you will find useful information for a pleasant stay and for exploring the surrounding area.</p>
+  <nav aria-label="Guide contents">
+    <ul class="kat-vsebina">
+      <li><a href="#en-3">Your stay</a></li>
+      <li><a href="#en-25">At B&amp;W Križ</a></li>
+      <li><a href="#en-37">Food and wine</a></li>
+      <li><a href="#en-61">Explore the area</a></li>
+      <li><a href="#en-83">Sports and outdoor activities</a></li>
     </ul>
-
-    <h3>Pohodništvo / <span lang="en">Hiking</span> / <span lang="de">Wandern</span> / <span lang="it">Escursioni</span></h3>
-    <ul class="seznam">
-      <li>Ferata</li>
-      <li><a href="http://vipavavalleysports.si/domov/hojaintek/">http://vipavavalleysports.si/domov/hojaintek/</a></li>
-      <li><a href="http://www.pespoti.si">http://www.pespoti.si</a></li>
-      <li><a href="http://www.vipavskadolina.si/aktivno/pohodnistvo">http://www.vipavskadolina.si/aktivno/pohodnistvo</a></li>
-      <li><a href="https://www.bergfex.si/sommer/vipava/touren/wandern/">https://www.bergfex.si/sommer/vipava/touren/wandern/</a></li>
-    </ul>
-
-    <h3>Kolesarstvo / <span lang="en">Cycling</span> / <span lang="de">Radfahren</span> / <span lang="it">Ciclismo</span></h3>
-    <ul class="seznam">
-      <li>ROCKVELO</li>
-      <li><a href="http://vipavavalleysports.si/domov/gorskokolesarstvo/">http://vipavavalleysports.si/domov/gorskokolesarstvo/</a></li>
-      <li><a href="https://www.bikemap.net/en/l/3239075/">https://www.bikemap.net/en/l/3239075/</a></li>
-      <li><a href="https://www.bike-alpeadria.com/en/">https://www.bike-alpeadria.com/en/</a></li>
-      <li><a href="http://izvirna-vipavska.si/sites/izvirna-vipavska.si/files/01_zgibanka_zadaj_web_lr.pdf">http://izvirna-vipavska.si/sites/izvirna-vipavska.si/files/01_zgibanka_zadaj_web_lr.pdf</a></li>
-      <li><a href="https://issuu.com/slovenia/docs/cycling-slovenia-en_57d4862ff14d2e">https://issuu.com/slovenia/docs/cycling-slovenia-en_57d4862ff14d2e</a></li>
-      <li><a href="https://www.wikiloc.com/trails/mountain-biking/slovenia/vipava">https://www.wikiloc.com/trails/mountain-biking/slovenia/vipava</a></li>
-    </ul>
-
-    <h3>Užitek ob Vipavi / <span lang="en">Enjoying Vipava river</span> / <span lang="de">Vipava Fluss genießen</span> / <span lang="it">Godendo il fiume Vipava</span></h3>
-    <p>Skriti kotički / <span lang="en">Secret places</span> / <span lang="de">Geheime Orte</span> / <span lang="it">Posti segreti</span></p>
-    <p>Kajak in sup / <span lang="en">Kayak and SUP</span> / <span lang="de">Kajak und SUP</span> / <span lang="it">Kayak e SUP</span></p>
-    <ul class="seznam">
-      <li><a href="https://www.thinkslovenia.com/sports-activities/kayaking">https://www.thinkslovenia.com/sports-activities/kayaking</a></li>
-      <li><a href="http://www.dksport.si/bovec-kayak-soca/">http://www.dksport.si/bovec-kayak-soca/</a></li>
-    </ul>
-
-    <h3>Športno letenje / <span lang="en">Sport flying</span> / <span lang="de">Sportflugen</span> / <span lang="it">Volo sportivo</span></h3>
+  </nav>
+  <section id="en-3" aria-labelledby="en-3-t">
+    <h2 id="en-3-t">Your stay</h2>
+    <p>Check-in is from 5:00 pm to 9:00 pm, or at another time by prior arrangement. On arrival, please have an identity document for each guest, as we need these for guest registration.</p>
+    <p>You may drive up to the house to unload your luggage. Afterwards, please park in the lower car park. The upper car park is reserved for local residents.</p>
+    <p>The lower car park is lit at night.</p>
+    <p>Check-out is by 10:00 am, or by arrangement. You can pay by cash or card. When leaving, please leave your keys in your room door.</p>
+    <h3 id="en-8">House rules</h3>
+    <p>Please observe quiet hours from 10:00 pm to 7:00 am and avoid disturbing other guests. The entrance doors are locked during these hours. You have a key to the entrance as well as your room key.</p>
+    <p>Smoking is prohibited in all indoor areas, including bedrooms, bathrooms and shared spaces. Smoking is permitted only on the terrace. Breaching this rule may result in additional cleaning and remediation costs being charged to the guest.</p>
+    <p>Pets are welcome by prior arrangement.</p>
+    <p>Cats also live on the property. If you have an allergy or are uncomfortable around cats, please let us know so we can make your stay more comfortable.</p>
+    <p>Please take care of the furnishings and equipment. Let us know if you notice a fault or cause any damage. We may charge for the repair or replacement of deliberately damaged items.</p>
+    <h3 id="en-14">Rooms and practical information</h3>
+    <p>The rooms have underfloor heating and cooling. Adjust the temperature using the control in your room (turn left for cooling and right for heating).</p>
+    <p>Connect to a Wi-Fi network whose name begins with slamic or ASUS. The password for all networks is [geslo vstavim ob objavi].</p>
+    <p>Room cleaning and bed linen changes are available on request. Please let us know if you would like either service.</p>
+    <p>Extra towels and toilet paper are available on top of the cupboard in the hallway.</p>
+    <p>A sewing kit and shoe-cleaning kit are also available on request.</p>
+    <p>Each room has a fridge; a television is available in the shared lounge.</p>
+    <p>Tap water is safe to drink.</p>
+    <p>We are located in a peaceful, safe area. If you would like extra security for your valuables, a safe is available at reception.</p>
+    <p>Sustainability matters to us, so we appreciate it if you switch off the lights and close the windows when leaving your room. Please also keep the windows closed while the heating or cooling is on.</p>
+    <p>The Vipava Valley can experience strong bora winds, so closing the windows is also important for safety.</p>
   </section>
+  <section id="en-25" aria-labelledby="en-25-t">
+    <h2 id="en-25-t">At B&amp;W Križ</h2>
+    <p>Guests are welcome to use the shared lounge, which opens directly onto the terrace. It is a place to spend time together, read a book or simply enjoy a quiet moment.</p>
+    <p>You may use the small kitchen with a hob, microwave and electric kettle.</p>
+    <p>A barbecue is available on the terrace during the summer season, by prior arrangement. Please bring your own charcoal.</p>
+    <p>B&amp;W stands for Bed &amp; Wine, reflecting our connection with the Vipava Valley's wine culture. Complimentary house wine (bag-in-box) is available in the fridge in the shared lounge. Bottled wines are also available for purchase.</p>
+    <p>If you would like to discover local wines and meet their producers, we will be happy to recommend nearby winemakers.</p>
+    <p>Please tidy up after using the kitchen and shared spaces, leaving them ready for other guests.</p>
+    <h3 id="en-32">Breakfast</h3>
+    <p>Breakfast is served from 8:00 am to 10:00 am, or by prior arrangement, in the shared lounge or on the terrace when the weather allows.</p>
+    <p>We favour locally sourced ingredients. Breakfast includes savoury and sweet options, bread, butter, jam, cereals, yoghurt and more. When there are more guests, we offer a buffet; otherwise, breakfast is served individually.</p>
+    <p>To reduce food waste, we adjust portions to the number and preferences of our guests. If you would like more of anything, we will be happy to serve you.</p>
+    <p>Please let us know about allergies, dietary restrictions or special requests when booking or, at the latest, on arrival.</p>
+  </section>
+  <section id="en-37" aria-labelledby="en-37-t">
+    <h2 id="en-37-t">Food and wine</h2>
+    <p>Vipavski Križ and the surrounding villages have a long winemaking tradition. We recommend visiting one of the local winemakers, all within walking distance.</p>
+    <h3 id="en-39">Food and wine in Vipavski Križ</h3>
+    <p>You can also explore these local food and wine providers:</p>
+    <ul class="seznam">
+      <li><a href="https://www.vipavskikriz.si/sl" target="_blank" rel="noopener">Zavod Vipavski Križ<span class="sr"> (opens in new tab)</span></a></li>
+      <li><a href="https://share.google/wHEJfsNcmQvJs1P9D" target="_blank" rel="noopener">Hiša okusov<span class="sr"> (opens in new tab)</span></a></li>
+    </ul>
+    <h4>Vipavski Križ</h4>
+    <ul class="seznam">
+      <li>Vina Kovač, Vipavski Križ 25 – 051 422 481</li>
+      <li>Januš Valič, Vipavski Križ 14/a – 051 385 116</li>
+      <li>Vinarstvo Jazbar, Vipavski Križ 55 – 031 613 892</li>
+      <li>Vinarstvo Černigoj, Vipavski Križ 1/h – 041 728 525</li>
+    </ul>
+    <h4>Nearby</h4>
+    <ul class="seznam">
+      <li>Branko Brataševec, Male Žablje 10/a – 041 504 504</li>
+      <li>Vina Valič, Cesta 34 – 031 850 283</li>
+      <li>Peter Bakaršič, Male Žablje 62/a – 031 868 121</li>
+      <li>Vinarstvo Valter Brataševec, Male Žablje 33/a – 041 551 806</li>
+    </ul>
+    <p>Please arrange wine tastings in advance.</p>
+    <p>If you would like to visit other winemakers in the Vipava Valley, ask us for recommendations.</p>
+    <p>Winemakers may also offer a small bite to eat, and you can enjoy a platter of local specialities at Darovi Vipavske. For a full meal, we suggest driving a few kilometres to one of these places:</p>
+    <ul class="seznam">
+      <li><a href="https://share.google/tdKhXSo05UhGqZsyZ" target="_blank" rel="noopener">Gostilna pri izviru Hublja<span class="sr"> (opens in new tab)</span></a></li>
+      <li><a href="https://share.google/ymfZ8O9V81XeVXMCn" target="_blank" rel="noopener">Gostilna Sivi Čaven<span class="sr"> (opens in new tab)</span></a></li>
+      <li><a href="https://share.google/WSHasc03GXmfHLeI0" target="_blank" rel="noopener">Picerija Grad Ozeljan<span class="sr"> (opens in new tab)</span></a></li>
+      <li><a href="https://share.google/jj14ofEc0njTpa84a" target="_blank" rel="noopener">Kriket<span class="sr"> (opens in new tab)</span></a></li>
+    </ul>
+    <p>Check opening hours and locations on Google Maps.</p>
+  </section>
+  <section id="en-61" aria-labelledby="en-61-t">
+    <h2 id="en-61-t">Explore the area</h2>
+    <p>Vipavski Križ is a small historic village best explored on foot. Wander through its narrow streets, visit the monastery church and enjoy views across the Vipava Valley.</p>
+    <p>There is a children's playground and a sports ground east of the castle.</p>
+    <p>An approximately 8 km walking trail, marked with signposts, runs around Vipavski Križ. We do not recommend it in summer, as much of the route is exposed to the sun. Instead, drive to the Vipava River and enjoy a cooler walk along its banks.</p>
+    <h3 id="en-65">A few ideas for excursions</h3>
+    <p>In the Vipava Valley and nearby:</p>
+    <ul class="seznam">
+      <li>The Gora plateau: Otlica Natural Window, the ice cave, limestone pavements and rock basins, and nature reserves on the plateau (Golaki, Smrekova draga, Paradana, Smrečje).</li>
+      <li>Rivers and springs: Vipava, Hubelj, Bela.</li>
+      <li>First World War heritage: the Cerje monument and trenches on Sabotin.</li>
+      <li>Nova Gorica and surroundings: Bourbon tomb, Europe Square, Solkan Bridge, Sveta Gora.</li>
+      <li>Castles and manor houses: Goče, Vipava, Zemono, Rihemberk, Kromberk, Vipavski Križ.</li>
+      <li>Museums and galleries: Pilon Gallery, Kromberk Castle, Ajdovščina Museum Collection, Lokar Gallery, Lična hiša Gallery, Museum on the Border, Wine Museum.</li>
+      <li>Industrial heritage: ironworks by the Hubelj, Jochmann's Mill in Ajdovščina.</li>
+      <li>Archaeological heritage: Castra, Ad Pirum (Hrušica), the Battle of the Frigidus River, the aqueduct above Vrtovin, the fortified settlement above Črniče.</li>
+    </ul>
+    <h4>For a day trip</h4>
+    <ul class="seznam">
+      <li>Soča Valley: the Soča River, Kanin, Kobarid with its ossuary and First World War museum.</li>
+      <li>The Karst: Štanjel, Lipica, Škocjan Caves (UNESCO).</li>
+      <li>Idrija (UNESCO): historic town centre, mercury mine, lace and žlikrofi dumplings.</li>
+      <li>Slovenian Istria</li>
+      <li>Friuli and nearby Italy: Trieste, Grado, Aquileia, Gorizia.</li>
+      <li>Venice</li>
+      <li>Ljubljana</li>
+    </ul>
+  </section>
+  <section id="en-83" aria-labelledby="en-83-t">
+    <h2 id="en-83-t">Sports and outdoor activities</h2>
+    <p>The Vipava Valley offers many opportunities for hiking, cycling, climbing, paragliding and other outdoor activities.</p>
+    <p>For detailed information, suggested routes and activity providers, visit the <a href="https://www.vipavskadolina.si/aktivno" target="_blank" rel="noopener">Vipava Valley – Active tourism portal<span class="sr"> (opens in new tab)</span></a></p>
+    <p>You can also ask us for information and recommendations.</p>
+  </section>
+</section>
+
+<section id="de" lang="de" class="jezik" aria-labelledby="de-h1">
+  <h1 id="de-h1">Willkommen im B&amp;W Križ</h1>
+  <p>Hier finden Sie nützliche Informationen für einen angenehmen Aufenthalt und zur Erkundung der Umgebung.</p>
+  <nav aria-label="Inhalt des Leitfadens">
+    <ul class="kat-vsebina">
+      <li><a href="#de-3">Ihr Aufenthalt</a></li>
+      <li><a href="#de-25">Bei uns</a></li>
+      <li><a href="#de-37">Essen und Wein</a></li>
+      <li><a href="#de-61">Entdecken Sie die Umgebung</a></li>
+      <li><a href="#de-83">Sport und Aktivitäten in der Natur</a></li>
+    </ul>
+  </nav>
+  <section id="de-3" aria-labelledby="de-3-t">
+    <h2 id="de-3-t">Ihr Aufenthalt</h2>
+    <p>Die Anreise ist zwischen 17:00 und 21:00 Uhr oder nach vorheriger Absprache möglich. Bitte halten Sie bei der Ankunft die Ausweisdokumente aller Gäste bereit, da wir diese für die Anmeldung benötigen.</p>
+    <p>Sie können mit dem Auto bis zum Haus fahren und Ihr Gepäck ausladen. Anschließend bitten wir Sie, auf dem unteren Parkplatz zu parken. Der obere Parkplatz ist den Anwohnern vorbehalten.</p>
+    <p>Der untere Parkplatz ist nachts beleuchtet.</p>
+    <p>Bitte verlassen Sie Ihr Zimmer bis 10:00 Uhr oder nach Absprache. Sie können bar oder mit Karte bezahlen. Bitte lassen Sie bei der Abreise die Schlüssel in der Zimmertür stecken.</p>
+    <h3 id="de-8">Hausordnung</h3>
+    <p>Bitte beachten Sie die Nachtruhe von 22:00 bis 7:00 Uhr und nehmen Sie Rücksicht auf andere Gäste. Während dieser Zeit sind die Eingangstüren abgeschlossen. Sie erhalten neben dem Zimmerschlüssel auch einen Schlüssel für die Eingangstür.</p>
+    <p>Das Rauchen ist in allen Innenräumen, einschließlich Zimmern, Badezimmern und Gemeinschaftsräumen, verboten. Rauchen ist ausschließlich auf der Terrasse gestattet. Bei Verstößen können dem Gast zusätzliche Kosten für Reinigung und Beseitigung der Folgen in Rechnung gestellt werden.</p>
+    <p>Haustiere sind nach vorheriger Absprache erlaubt.</p>
+    <p>Bei uns leben auch Katzen. Falls Sie allergisch sind oder sich in der Nähe von Katzen unwohl fühlen, teilen Sie uns dies bitte mit, damit wir Ihren Aufenthalt angenehmer gestalten können.</p>
+    <p>Bitte gehen Sie sorgsam mit der Einrichtung um. Melden Sie uns Defekte oder verursachte Schäden. Bei vorsätzlich verursachten Schäden können wir die Reparatur- oder Ersatzkosten berechnen.</p>
+    <h3 id="de-14">Zimmer und praktische Informationen</h3>
+    <p>Die Zimmer verfügen über Fußbodenheizung und -kühlung. Die Temperatur stellen Sie am Regler im Zimmer ein (nach links zum Kühlen, nach rechts zum Heizen).</p>
+    <p>Wählen Sie ein WLAN-Netzwerk, dessen Name mit slamic oder ASUS beginnt. Das Passwort lautet für alle Netzwerke [geslo vstavim ob objavi].</p>
+    <p>Die Zimmerreinigung und der Bettwäschewechsel erfolgen auf Wunsch. Bitte geben Sie uns Bescheid, wenn Sie einen dieser Services benötigen.</p>
+    <p>Zusätzliche Handtücher und Toilettenpapier finden Sie oben auf dem Schrank im Flur.</p>
+    <p>Ein Nähset und ein Schuhputzset sind auf Anfrage erhältlich.</p>
+    <p>In den Zimmern gibt es Kühlschränke; ein Fernseher steht im Gemeinschaftsraum zur Verfügung.</p>
+    <p>Das Leitungswasser ist trinkbar.</p>
+    <p>Wir befinden uns in einer ruhigen und sicheren Umgebung. Wenn Sie Ihre Wertsachen zusätzlich sichern möchten, steht Ihnen an der Rezeption ein Safe zur Verfügung.</p>
+    <p>Nachhaltigkeit ist uns wichtig. Deshalb freuen wir uns, wenn Sie beim Verlassen des Zimmers das Licht ausschalten und die Fenster schließen. Bitte lassen Sie die Fenster auch während des Heizens oder Kühlens geschlossen.</p>
+    <p>Im Vipava-Tal kann die Bora sehr stark wehen. Das Schließen der Fenster ist daher auch aus Sicherheitsgründen wichtig.</p>
+  </section>
+  <section id="de-25" aria-labelledby="de-25-t">
+    <h2 id="de-25-t">Bei uns</h2>
+    <p>Unser Gemeinschaftsraum mit direktem Zugang zur Terrasse steht allen Gästen zur Verfügung. Hier können Sie sich unterhalten, ein Buch lesen oder einfach einen ruhigen Moment genießen.</p>
+    <p>Sie können die kleine Küche mit Kochfeld, Mikrowelle und Wasserkocher nutzen.</p>
+    <p>Im Sommer steht auf der Terrasse nach vorheriger Absprache ein Grill zur Verfügung. Bitte bringen Sie Ihre eigene Holzkohle mit.</p>
+    <p>B&amp;W steht für Bed &amp; Wine und spiegelt unsere Verbundenheit mit der Weinkultur des Vipava-Tals wider. Im Kühlschrank des Gemeinschaftsraums steht kostenlos Hauswein (Bag-in-Box) bereit. Flaschenweine können käuflich erworben werden.</p>
+    <p>Wenn Sie die Weine des Vipava-Tals und ihre Erzeuger näher kennenlernen möchten, empfehlen wir Ihnen gerne Winzer aus der Umgebung.</p>
+    <p>Bitte räumen Sie nach der Nutzung der Küche und der Gemeinschaftsräume auf und hinterlassen Sie diese ordentlich für die nächsten Gäste.</p>
+    <h3 id="de-32">Frühstück</h3>
+    <p>Das Frühstück servieren wir von 8:00 bis 10:00 Uhr oder nach vorheriger Absprache im Gemeinschaftsraum oder bei geeignetem Wetter auf der Terrasse.</p>
+    <p>Bei der Zubereitung bevorzugen wir regionale Zutaten. Zum Angebot gehören herzhafte und süße Speisen, Brot, Butter, Marmelade, Müsli, Joghurt und mehr. Bei einer größeren Gästezahl bereiten wir ein Buffet vor, ansonsten servieren wir das Frühstück individuell.</p>
+    <p>Um Lebensmittelverschwendung zu vermeiden, passen wir die Portionen an die Anzahl und Wünsche unserer Gäste an. Wenn Sie noch etwas möchten, servieren wir Ihnen gerne mehr.</p>
+    <p>Bitte informieren Sie uns über Allergien, Ernährungseinschränkungen oder besondere Wünsche bei der Buchung oder spätestens bei der Ankunft.</p>
+  </section>
+  <section id="de-37" aria-labelledby="de-37-t">
+    <h2 id="de-37-t">Essen und Wein</h2>
+    <p>Vipavski Križ und die umliegenden Dörfer haben eine lange Weinbautradition. Wir empfehlen einen Besuch bei einem der örtlichen Winzer, die Sie bequem zu Fuß erreichen können.</p>
+    <h3 id="de-39">Essen und Wein in Vipavski Križ</h3>
+    <p>Im Ort finden Sie außerdem folgende Anbieter für Essen und Wein:</p>
+    <ul class="seznam">
+      <li><a href="https://www.vipavskikriz.si/sl" target="_blank" rel="noopener">Zavod Vipavski Križ<span class="sr"> (öffnet in neuem Tab)</span></a></li>
+      <li><a href="https://share.google/wHEJfsNcmQvJs1P9D" target="_blank" rel="noopener">Hiša okusov<span class="sr"> (öffnet in neuem Tab)</span></a></li>
+    </ul>
+    <h4>Vipavski Križ</h4>
+    <ul class="seznam">
+      <li>Vina Kovač, Vipavski Križ 25 – 051 422 481</li>
+      <li>Januš Valič, Vipavski Križ 14/a – 051 385 116</li>
+      <li>Vinarstvo Jazbar, Vipavski Križ 55 – 031 613 892</li>
+      <li>Vinarstvo Černigoj, Vipavski Križ 1/h – 041 728 525</li>
+    </ul>
+    <h4>In der näheren Umgebung</h4>
+    <ul class="seznam">
+      <li>Branko Brataševec, Male Žablje 10/a – 041 504 504</li>
+      <li>Vina Valič, Cesta 34 – 031 850 283</li>
+      <li>Peter Bakaršič, Male Žablje 62/a – 031 868 121</li>
+      <li>Vinarstvo Valter Brataševec, Male Žablje 33/a – 041 551 806</li>
+    </ul>
+    <p>Bitte vereinbaren Sie Weinverkostungen im Voraus.</p>
+    <p>Wenn Sie weitere Winzer im Vipava-Tal besuchen möchten, fragen Sie uns nach Empfehlungen.</p>
+    <p>Auch bei Winzern bekommen Sie oft eine Kleinigkeit zu essen; bei Darovi Vipavske können Sie eine Platte mit regionalen Spezialitäten genießen. Für eine vollständige Mahlzeit empfehlen wir Ihnen, ein paar Kilometer zu einem dieser Lokale zu fahren:</p>
+    <ul class="seznam">
+      <li><a href="https://share.google/tdKhXSo05UhGqZsyZ" target="_blank" rel="noopener">Gostilna pri izviru Hublja<span class="sr"> (öffnet in neuem Tab)</span></a></li>
+      <li><a href="https://share.google/ymfZ8O9V81XeVXMCn" target="_blank" rel="noopener">Gostilna Sivi Čaven<span class="sr"> (öffnet in neuem Tab)</span></a></li>
+      <li><a href="https://share.google/WSHasc03GXmfHLeI0" target="_blank" rel="noopener">Picerija Grad Ozeljan<span class="sr"> (öffnet in neuem Tab)</span></a></li>
+      <li><a href="https://share.google/jj14ofEc0njTpa84a" target="_blank" rel="noopener">Kriket<span class="sr"> (öffnet in neuem Tab)</span></a></li>
+    </ul>
+    <p>Öffnungszeiten und Standorte finden Sie auf Google Maps.</p>
+  </section>
+  <section id="de-61" aria-labelledby="de-61-t">
+    <h2 id="de-61-t">Entdecken Sie die Umgebung</h2>
+    <p>Vipavski Križ ist ein kleiner historischer Ort, den man am besten zu Fuß erkundet. Schlendern Sie durch die engen Gassen, besuchen Sie die Klosterkirche und genießen Sie den Blick über das Vipava-Tal.</p>
+    <p>Östlich der Burg befinden sich ein Kinderspielplatz und ein Sportplatz.</p>
+    <p>Rund um Vipavski Križ führt ein etwa 8 km langer, ausgeschilderter Wanderweg. Im Sommer empfehlen wir ihn wegen der starken Sonneneinstrahlung nicht. Fahren Sie dann lieber zum Fluss Vipava und genießen Sie einen kühleren Spaziergang an seinem Ufer.</p>
+    <h3 id="de-65">Einige Ausflugsideen</h3>
+    <p>Im Vipava-Tal und in der näheren Umgebung:</p>
+    <ul class="seznam">
+      <li>Ausflug auf die Hochebene Gora: Naturfenster von Otlica, Eishöhle, Karren und Felsmulden sowie Naturschutzgebiete auf der Hochebene (Golaki, Smrekova draga, Paradana, Smrečje).</li>
+      <li>Flüsse und Quellen: Vipava, Hubelj, Bela.</li>
+      <li>Erinnerungsorte des Ersten Weltkriegs: Denkmal auf dem Cerje und Schützengräben auf dem Sabotin.</li>
+      <li>Nova Gorica und Umgebung: Bourbonengruft, Europaplatz, Solkan-Brücke, Sveta Gora.</li>
+      <li>Burgen und Schlösser: Goče, Vipava, Zemono, Rihemberk, Kromberk, Vipavski Križ.</li>
+      <li>Museen und Galerien: Pilon-Galerie, Schloss Kromberk, Museumssammlung Ajdovščina, Lokar-Galerie, Galerie Lična hiša, Grenzmuseum, Weinmuseum.</li>
+      <li>Industriekultur: ehemalige Eisenwerke am Hubelj, Jochmann-Mühle in Ajdovščina.</li>
+      <li>Archäologisches Erbe: Castra, Ad Pirum (Hrušica), Schlacht am Frigidus, Aquädukt oberhalb von Vrtovin, befestigte Siedlung oberhalb von Črniče.</li>
+    </ul>
+    <h4>Für einen Tagesausflug</h4>
+    <ul class="seznam">
+      <li>Soča-Tal: Fluss Soča, Kanin, Kobarid mit Beinhaus und Museum zum Ersten Weltkrieg.</li>
+      <li>Karst: Štanjel, Lipica, Höhlen von Škocjan (UNESCO).</li>
+      <li>Idrija (UNESCO): historische Altstadt, Quecksilberbergwerk, Spitze und Žlikrofi (gefüllte Teigtaschen).</li>
+      <li>Slowenisch-Istrien</li>
+      <li>Friaul und das nahe Italien: Triest, Grado, Aquileia, Görz.</li>
+      <li>Venedig</li>
+      <li>Ljubljana</li>
+    </ul>
+  </section>
+  <section id="de-83" aria-labelledby="de-83-t">
+    <h2 id="de-83-t">Sport und Aktivitäten in der Natur</h2>
+    <p>Das Vipava-Tal bietet zahlreiche Möglichkeiten zum Wandern, Radfahren, Klettern, Gleitschirmfliegen und für weitere Aktivitäten in der Natur.</p>
+    <p>Ausführliche Informationen, Routenvorschläge und Anbieter finden Sie auf dem Tourismusportal <a href="https://www.vipavskadolina.si/aktivno" target="_blank" rel="noopener">Vipava Valley – Aktiv<span class="sr"> (öffnet in neuem Tab)</span></a></p>
+    <p>Für weitere Informationen und Empfehlungen können Sie sich auch an uns wenden.</p>
+  </section>
+</section>
+
+<section id="it" lang="it" class="jezik" aria-labelledby="it-h1">
+  <h1 id="it-h1">Benvenuti al B&amp;W Križ</h1>
+  <p>Qui trovate informazioni utili per un piacevole soggiorno e per esplorare i dintorni.</p>
+  <nav aria-label="Indice della guida">
+    <ul class="kat-vsebina">
+      <li><a href="#it-3">Il vostro soggiorno</a></li>
+      <li><a href="#it-25">Da noi</a></li>
+      <li><a href="#it-37">Cibo e vino</a></li>
+      <li><a href="#it-61">Esplorate i dintorni</a></li>
+      <li><a href="#it-83">Sport e attività all'aria aperta</a></li>
+    </ul>
+  </nav>
+  <section id="it-3" aria-labelledby="it-3-t">
+    <h2 id="it-3-t">Il vostro soggiorno</h2>
+    <p>Il check-in è possibile dalle 17:00 alle 21:00 oppure in altri orari previo accordo. All'arrivo vi chiediamo i documenti d'identità di tutti gli ospiti, necessari per la registrazione.</p>
+    <p>Potete arrivare in auto fino alla struttura per scaricare i bagagli. Vi chiediamo poi di parcheggiare nel parcheggio inferiore. Quello superiore è riservato ai residenti.</p>
+    <p>Il parcheggio inferiore è illuminato di notte.</p>
+    <p>Il check-out è entro le 10:00, salvo accordi diversi. Potete pagare in contanti o con carta. Alla partenza vi chiediamo di lasciare le chiavi nella porta della camera.</p>
+    <h3 id="it-8">Regole della casa</h3>
+    <p>Vi chiediamo di rispettare il silenzio dalle 22:00 alle 7:00, senza disturbare gli altri ospiti. Durante queste ore le porte d'ingresso sono chiuse a chiave. Oltre alla chiave della camera avete anche quella dell'ingresso.</p>
+    <p>È vietato fumare in tutti gli ambienti interni, comprese camere, bagni e spazi comuni. È consentito fumare esclusivamente sulla terrazza. La violazione del divieto può comportare l'addebito all'ospite di costi aggiuntivi per la pulizia e la rimozione delle conseguenze del fumo.</p>
+    <p>Gli animali domestici sono ammessi previo accordo.</p>
+    <p>Da noi vivono anche dei gatti. Se siete allergici o non vi sentite a vostro agio in loro presenza, avvisateci: cercheremo di rendere più piacevole il vostro soggiorno.</p>
+    <p>Vi chiediamo di trattare con cura gli arredi e le attrezzature. Segnalateci eventuali guasti o danni. In caso di danni intenzionali, potremmo addebitare i costi di riparazione o sostituzione.</p>
+    <h3 id="it-14">Camere e informazioni pratiche</h3>
+    <p>Le camere dispongono di riscaldamento e raffrescamento a pavimento. Potete regolare la temperatura con il comando in camera (a sinistra per raffrescare, a destra per riscaldare).</p>
+    <p>Selezionate una rete Wi-Fi il cui nome inizi con slamic oppure ASUS. La password è la stessa per tutte le reti: [geslo vstavim ob objavi].</p>
+    <p>La pulizia delle camere e il cambio della biancheria da letto si effettuano su richiesta. Avvisateci se desiderate uno di questi servizi.</p>
+    <p>Asciugamani aggiuntivi e carta igienica sono disponibili sopra l'armadio nel corridoio.</p>
+    <p>Su richiesta sono disponibili anche un kit da cucito e un kit per la pulizia delle scarpe.</p>
+    <p>Nelle camere sono presenti frigoriferi; la televisione si trova nello spazio comune.</p>
+    <p>L'acqua del rubinetto è potabile.</p>
+    <p>Ci troviamo in una zona tranquilla e sicura. Se desiderate custodire i vostri oggetti di valore con maggiore sicurezza, alla reception è disponibile una cassaforte.</p>
+    <p>La sostenibilità è importante per noi. Vi saremmo grati se spegneste le luci e chiudeste le finestre quando uscite dalla camera. Vi chiediamo inoltre di tenere le finestre chiuse durante il riscaldamento o il raffrescamento.</p>
+    <p>Nella Valle del Vipava può soffiare forte la bora: chiudere le finestre è quindi importante anche per la sicurezza.</p>
+  </section>
+  <section id="it-25" aria-labelledby="it-25-t">
+    <h2 id="it-25-t">Da noi</h2>
+    <p>Gli ospiti possono utilizzare lo spazio comune, che dà direttamente sulla terrazza. Qui potete stare in compagnia, leggere un libro o semplicemente godervi un momento di tranquillità.</p>
+    <p>Potete utilizzare la piccola cucina con piano cottura, forno a microonde e bollitore elettrico.</p>
+    <p>Durante la stagione estiva è disponibile un barbecue sulla terrazza, previo accordo. Vi chiediamo di portare la vostra carbonella.</p>
+    <p>B&amp;W significa Bed &amp; Wine e riflette il nostro legame con la tradizione vinicola della Valle del Vipava. Nel frigorifero dello spazio comune trovate gratuitamente il vino della casa (bag-in-box). Sono disponibili anche vini in bottiglia a pagamento.</p>
+    <p>Se desiderate conoscere meglio i vini della Valle del Vipava e i loro produttori, saremo lieti di consigliarvi alcuni viticoltori locali.</p>
+    <p>Dopo aver utilizzato la cucina e gli spazi comuni, vi chiediamo di riordinare e lasciarli in ordine anche per gli altri ospiti.</p>
+    <h3 id="it-32">Colazione</h3>
+    <p>La colazione viene servita dalle 8:00 alle 10:00, oppure previo accordo, nello spazio comune o sulla terrazza quando il tempo lo permette.</p>
+    <p>Per la colazione privilegiamo ingredienti locali. L'offerta comprende proposte dolci e salate, pane, burro, marmellata, cereali, yogurt e altro ancora. Quando gli ospiti sono numerosi prepariamo un buffet; altrimenti serviamo la colazione individualmente.</p>
+    <p>Per ridurre gli sprechi alimentari, adattiamo le porzioni al numero e alle preferenze degli ospiti. Se desiderate altro, saremo felici di servirvelo.</p>
+    <p>Vi chiediamo di comunicarci eventuali allergie, restrizioni alimentari o richieste particolari al momento della prenotazione o, al più tardi, all'arrivo.</p>
+  </section>
+  <section id="it-37" aria-labelledby="it-37-t">
+    <h2 id="it-37-t">Cibo e vino</h2>
+    <p>Vipavski Križ e i villaggi vicini vantano una lunga tradizione vitivinicola. Vi consigliamo di visitare uno dei produttori locali, raggiungibili anche a piedi.</p>
+    <h3 id="it-39">Cibo e vino a Vipavski Križ</h3>
+    <p>Nel borgo trovate anche questi operatori locali nel settore enogastronomico:</p>
+    <ul class="seznam">
+      <li><a href="https://www.vipavskikriz.si/sl" target="_blank" rel="noopener">Zavod Vipavski Križ<span class="sr"> (si apre in una nuova scheda)</span></a></li>
+      <li><a href="https://share.google/wHEJfsNcmQvJs1P9D" target="_blank" rel="noopener">Hiša okusov<span class="sr"> (si apre in una nuova scheda)</span></a></li>
+    </ul>
+    <h4>Vipavski Križ</h4>
+    <ul class="seznam">
+      <li>Vina Kovač, Vipavski Križ 25 – 051 422 481</li>
+      <li>Januš Valič, Vipavski Križ 14/a – 051 385 116</li>
+      <li>Vinarstvo Jazbar, Vipavski Križ 55 – 031 613 892</li>
+      <li>Vinarstvo Černigoj, Vipavski Križ 1/h – 041 728 525</li>
+    </ul>
+    <h4>Nelle immediate vicinanze</h4>
+    <ul class="seznam">
+      <li>Branko Brataševec, Male Žablje 10/a – 041 504 504</li>
+      <li>Vina Valič, Cesta 34 – 031 850 283</li>
+      <li>Peter Bakaršič, Male Žablje 62/a – 031 868 121</li>
+      <li>Vinarstvo Valter Brataševec, Male Žablje 33/a – 041 551 806</li>
+    </ul>
+    <p>Per le degustazioni consigliamo di prendere accordi in anticipo.</p>
+    <p>Se desiderate visitare altri produttori della Valle del Vipava, chiedeteci un consiglio.</p>
+    <p>Anche i viticoltori possono offrirvi qualcosa da mangiare; da Darovi Vipavske potete gustare un tagliere di specialità locali. Per un pasto completo vi suggeriamo di percorrere qualche chilometro in auto e raggiungere uno di questi locali:</p>
+    <ul class="seznam">
+      <li><a href="https://share.google/tdKhXSo05UhGqZsyZ" target="_blank" rel="noopener">Gostilna pri izviru Hublja<span class="sr"> (si apre in una nuova scheda)</span></a></li>
+      <li><a href="https://share.google/ymfZ8O9V81XeVXMCn" target="_blank" rel="noopener">Gostilna Sivi Čaven<span class="sr"> (si apre in una nuova scheda)</span></a></li>
+      <li><a href="https://share.google/WSHasc03GXmfHLeI0" target="_blank" rel="noopener">Picerija Grad Ozeljan<span class="sr"> (si apre in una nuova scheda)</span></a></li>
+      <li><a href="https://share.google/jj14ofEc0njTpa84a" target="_blank" rel="noopener">Kriket<span class="sr"> (si apre in una nuova scheda)</span></a></li>
+    </ul>
+    <p>Potete verificare gli orari di apertura e le posizioni su Google Maps.</p>
+  </section>
+  <section id="it-61" aria-labelledby="it-61-t">
+    <h2 id="it-61-t">Esplorate i dintorni</h2>
+    <p>Vipavski Križ è un piccolo borgo storico che si scopre al meglio a piedi. Passeggiate tra i vicoli, visitate la chiesa del monastero e ammirate il panorama sulla Valle del Vipava.</p>
+    <p>A est del castello si trovano un parco giochi per bambini e un campo sportivo.</p>
+    <p>Intorno a Vipavski Križ si snoda un percorso a piedi di circa 8 km, segnalato da cartelli. In estate non lo consigliamo perché è molto esposto al sole. In quel periodo è preferibile raggiungere in auto il fiume Vipava e passeggiare lungo le sue rive, dove è più fresco.</p>
+    <h3 id="it-65">Qualche idea per le escursioni</h3>
+    <p>Nella Valle del Vipava e nei dintorni:</p>
+    <ul class="seznam">
+      <li>Escursione sull'altopiano della Gora: finestra naturale di Otlica, grotta del ghiaccio, campi solcati e conche nella roccia, riserve naturali sull'altopiano (Golaki, Smrekova draga, Paradana, Smrečje).</li>
+      <li>Fiumi e sorgenti: Vipava, Hubelj, Bela.</li>
+      <li>Luoghi della Prima guerra mondiale: monumento di Cerje e trincee sul Sabotin.</li>
+      <li>Nova Gorica e dintorni: tomba dei Borbone, Piazza Europa, ponte di Solkan, Sveta Gora.</li>
+      <li>Castelli e dimore storiche: Goče, Vipava, Zemono, Rihemberk, Kromberk, Vipavski Križ.</li>
+      <li>Musei e gallerie: Galleria Pilon, Castello di Kromberk, Collezione museale di Ajdovščina, Galleria Lokar, Galleria Lična hiša, Museo del confine, Museo del vino.</li>
+      <li>Patrimonio industriale: antiche ferriere lungo il Hubelj, mulino di Jochmann ad Ajdovščina.</li>
+      <li>Patrimonio archeologico: Castra, Ad Pirum (Hrušica), battaglia del Frigido, acquedotto sopra Vrtovin, insediamento fortificato sopra Črniče.</li>
+    </ul>
+    <h4>Per una gita di un giorno</h4>
+    <ul class="seznam">
+      <li>Valle dell'Isonzo: fiume Soča, Kanin, Kobarid con ossario e museo della Prima guerra mondiale.</li>
+      <li>Carso: Štanjel, Lipica, Grotte di Škocjan (UNESCO).</li>
+      <li>Idrija (UNESCO): centro storico, miniera di mercurio, merletti e žlikrofi (ravioli tradizionali).</li>
+      <li>Istria slovena</li>
+      <li>Friuli e Italia vicina: Trieste, Grado, Aquileia, Gorizia.</li>
+      <li>Venezia</li>
+      <li>Lubiana</li>
+    </ul>
+  </section>
+  <section id="it-83" aria-labelledby="it-83-t">
+    <h2 id="it-83-t">Sport e attività all'aria aperta</h2>
+    <p>La Valle del Vipava offre numerose possibilità per escursioni a piedi, ciclismo, arrampicata, parapendio e altre attività nella natura.</p>
+    <p>Per informazioni dettagliate, itinerari suggeriti e operatori consultate il portale turistico <a href="https://www.vipavskadolina.si/aktivno" target="_blank" rel="noopener">Vipava Valley – Attività<span class="sr"> (si apre in una nuova scheda)</span></a></p>
+    <p>Per ulteriori informazioni e consigli potete rivolgervi anche a noi.</p>
+  </section>
+</section>
+
 </main>
+
+<script>
+(function(){
+  var ids=["sl","en","de","it"];
+  var links=document.querySelectorAll(".jez-izbira a");
+  function show(l,push){
+    if(ids.indexOf(l)<0) l="sl";
+    ids.forEach(function(i){document.getElementById(i).hidden=(i!==l);});
+    links.forEach(function(a){ if(a.getAttribute("data-jezik")===l){a.setAttribute("aria-current","true");}else{a.removeAttribute("aria-current");} });
+    if(push) window.scrollTo(0,0);
+  }
+  function fromHash(){
+    var h=location.hash.replace("#","");
+    if(ids.indexOf(h)>=0){show(h,false);return;}
+    var m=h.match(/^(sl|en|de|it)-/);
+    if(m){show(m[1],false);var e=document.getElementById(h);if(e)e.scrollIntoView();return;}
+    show("sl",false);
+  }
+  links.forEach(function(a){a.addEventListener("click",function(ev){ev.preventDefault();var l=a.getAttribute("data-jezik");history.replaceState(null,"","#"+l);show(l,true);});});
+  window.addEventListener("hashchange",fromHash);
+  fromHash();
+})();
+</script>
 
 <footer class="kat-noga">
   <div class="ovoj">

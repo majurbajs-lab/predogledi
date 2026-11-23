@@ -1,0 +1,114 @@
+/* KUNEJ Vino & Čokolada - predogled v1 */
+:root{--ink:#292928;--cokolada:#3a2217;--vino:#6e1f31;--vino-t:#561725;--zlato:#b8924f;--zlato-t:#7a5a22;--krem:#faf6ee;--krem2:#f1e8d8;--bela:#fff;--rob:#e2d6c0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--krem);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--vino)}
+a:hover{color:var(--vino-t)}
+:focus-visible{outline:3px solid var(--zlato);outline-offset:2px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.2;color:var(--cokolada);margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,6vw,3.6rem)}
+h2{font-size:clamp(1.7rem,4.2vw,2.5rem)}
+h3{font-size:1.3rem}
+p{margin:0 0 1em}
+.skok{position:absolute;left:-999px;top:0;background:var(--bela);padding:.6rem 1rem;z-index:100}
+.skok:focus{left:0}
+.predogled-pas{margin:0;background:var(--cokolada);color:#f6e7c8;text-align:center;font-size:.9rem;padding:.5rem 1rem;letter-spacing:.02em}
+.ovoj{width:100%;max-width:1160px;margin:0 auto;padding:0 1.25rem}
+.glava{background:var(--bela);border-bottom:1px solid var(--rob);position:sticky;top:0;z-index:50}
+.glava-vrstica{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px}
+.znak img{height:56px;width:auto}
+.meni{list-style:none;margin:0;padding:0;display:flex;gap:.25rem}
+.meni a{display:block;padding:.6rem .9rem;text-decoration:none;color:var(--ink);font-size:.98rem;letter-spacing:.03em;border-bottom:2px solid transparent}
+.meni a:hover,.meni a[aria-current=page]{color:var(--vino);border-bottom-color:var(--zlato)}
+.meni-gumb{display:none;background:none;border:1px solid var(--rob);border-radius:6px;padding:.55rem .8rem;font:inherit;color:var(--ink);cursor:pointer;align-items:center;gap:.5rem}
+.meni-crte,.meni-crte::before,.meni-crte::after{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.meni-crte::before,.meni-crte::after{content:"";position:absolute;left:0}
+.meni-crte::before{top:-6px}.meni-crte::after{top:6px}
+@media(max-width:820px){
+ .meni-gumb{display:inline-flex}
+ .navigacija{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bela);border-bottom:1px solid var(--rob);padding:.5rem 1.25rem 1rem}
+ .navigacija.odprt{display:block}
+ .meni{flex-direction:column}
+ .meni a{padding:.8rem .2rem;border-bottom:1px solid var(--krem2)}
+}
+.hero{position:relative;color:#fff;background:var(--cokolada);isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,14,8,.82),rgba(30,14,8,.35));z-index:-1}
+.hero-vsebina{padding-top:clamp(4rem,12vw,8rem);padding-bottom:clamp(4rem,12vw,8rem);max-width:1160px}
+.hero h1{color:#fff;max-width:16ch}
+.hero .podnaslov{font-size:1.2rem;max-width:40ch;color:#f6ead6}
+.hero.nizek .hero-vsebina{padding-top:clamp(3rem,8vw,5.5rem);padding-bottom:clamp(3rem,8vw,5.5rem)}
+.nadnaslov{font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--zlato-t);margin:0 0 .6rem;font-weight:600}
+.hero .nadnaslov{color:#e6c887}
+.gumbi{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.gumb{display:inline-block;background:var(--vino);color:#fff;text-decoration:none;padding:.8rem 1.5rem;border-radius:2px;border:2px solid var(--vino);font-size:1rem;letter-spacing:.03em;cursor:pointer;font-family:inherit}
+.gumb:hover{background:var(--vino-t);border-color:var(--vino-t);color:#fff}
+.gumb.rob{background:transparent;border-color:#fff;color:#fff}
+.gumb.rob:hover{background:#fff;color:var(--cokolada)}
+.gumb.rob-t{background:transparent;color:var(--vino)}
+.gumb.rob-t:hover{background:var(--vino);color:#fff}
+.razdelek{padding:clamp(3rem,8vw,5.5rem) 0}
+.razdelek.svetlo{background:var(--krem2)}
+.razdelek.temno{background:var(--cokolada);color:#f1e6d3}
+.razdelek.temno h2,.razdelek.temno h3{color:#fff}
+.razdelek.temno .nadnaslov{color:#e6c887}
+.razdelek.temno a:not(.gumb){color:#f0d79c}
+.dva{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.dva.obratno>:first-child{order:2}
+@media(max-width:820px){.dva{grid-template-columns:1fr}.dva.obratno>:first-child{order:0}}
+.slika-okvir{margin:0}
+.slika-okvir img{width:100%;border-radius:2px;box-shadow:0 14px 34px rgba(58,34,23,.22)}
+.slika-okvir figcaption{font-size:.85rem;color:#6b5d50;margin-top:.5rem}
+.temno .slika-okvir figcaption{color:#d9c9b0}
+.kartice{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:2rem}
+.kartica{background:var(--bela);border:1px solid var(--rob);border-top:3px solid var(--zlato);padding:1.5rem;display:flex;flex-direction:column}
+.kartica.s-sliko{padding:0}
+.kartica.s-sliko img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.kartica .telo{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;flex:1}
+.kartica p:last-child{margin-bottom:0}
+.kartica .cena{font-family:Georgia,serif;font-size:1.5rem;color:var(--vino);margin:.2rem 0 .6rem}
+.kartica ul{padding-left:1.2rem;margin:.3rem 0 1rem}
+.kartica .povezava{margin-top:auto;padding-top:.6rem}
+.omejeno{max-width:46rem}
+.sredina{text-align:center;margin-left:auto;margin-right:auto}
+.pasovi{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1.5rem}
+.pasovi figure{margin:0}
+.pasovi img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.seznam-kljuk{list-style:none;padding:0;margin:0 0 1.2rem}
+.seznam-kljuk li{padding:.45rem 0 .45rem 1.6rem;position:relative;border-bottom:1px solid var(--rob)}
+.seznam-kljuk li::before{content:"";position:absolute;left:0;top:1.05rem;width:.6rem;height:.6rem;background:var(--zlato);transform:rotate(45deg)}
+.temno .seznam-kljuk li{border-color:rgba(255,255,255,.18)}
+.vina-tabela{width:100%;border-collapse:collapse;margin-top:1rem;background:var(--bela)}
+.vina-tabela th,.vina-tabela td{text-align:left;padding:.8rem 1rem;border-bottom:1px solid var(--rob);vertical-align:top}
+.vina-tabela th{font-family:Georgia,serif;font-weight:400;color:var(--cokolada);background:var(--krem2)}
+.tabela-ovoj{overflow-x:auto}
+.mesto-dodamo{background:repeating-linear-gradient(135deg,#fff7df,#fff7df 10px,#fcefc4 10px,#fcefc4 20px);border:1px dashed var(--zlato-t);padding:1rem 1.25rem;color:#5a4410;font-size:.98rem}
+.cta{background:var(--vino);color:#fff;text-align:center;padding:clamp(3rem,7vw,4.5rem) 0}
+.cta h2{color:#fff}
+.cta p{max-width:40rem;margin:0 auto 1rem}
+.cta .gumbi{justify-content:center}
+.cta .gumb{background:#fff;color:var(--vino);border-color:#fff}
+.cta .gumb:hover{background:var(--krem2);color:var(--vino-t)}
+.cta .gumb.rob{background:transparent;color:#fff}
+.cta .gumb.rob:hover{background:#fff;color:var(--vino)}
+.noga{background:#211410;color:#d8cab5;padding:3rem 0 1.5rem;font-size:.97rem}
+.noga h3{color:#fff;font-size:1.05rem;letter-spacing:.04em}
+.noga a{color:#f0d79c}
+.noga-mreza{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+.noga ul{list-style:none;margin:0;padding:0}
+.noga li{margin-bottom:.35rem}
+.noga .pod{border-top:1px solid rgba(255,255,255,.15);margin:2rem 0 0;padding-top:1.2rem;font-size:.88rem;color:#b9a98f}
+.noga-logo{height:64px;width:auto;margin-bottom:1rem}
+.obrazec{display:grid;gap:1rem;max-width:34rem}
+.obrazec label{display:block;font-weight:600;margin-bottom:.25rem}
+.obrazec input,.obrazec textarea{width:100%;font:inherit;padding:.7rem .8rem;border:1px solid #9a8b75;border-radius:2px;background:#fff;color:var(--ink)}
+.obrazec textarea{min-height:8rem}
+.obrazec .soglasje{display:flex;gap:.6rem;align-items:flex-start;font-weight:400}
+.obrazec .soglasje input{width:auto;margin-top:.45rem}
+.obvestilo{background:#fff7df;border:1px solid var(--zlato);padding:1rem 1.25rem;margin:1rem 0}
+.podatki dt{font-weight:600;color:var(--cokolada);margin-top:1rem}
+.podatki dd{margin:0}
+.opombe{font-size:.93rem;color:#5d5043}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

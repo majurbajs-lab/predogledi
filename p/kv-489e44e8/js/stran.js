@@ -1,4 +1,4 @@
-/* KELVOR – predogled v1: mobilni meni. Brez knjižnic. */
+/* KELVOR – predogled v2: mobilni meni. Brez knjižnic. */
 (function () {
   'use strict';
   var gumb = document.querySelector('.meni-gumb');
